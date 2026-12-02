@@ -1,0 +1,362 @@
+{
+  "runId": "20261202-2113",
+  "generatedAt": "2026-12-02T21:13:54.761Z",
+  "sha256": "2911e26ff0e749f7feb6730f55f1bbfdfba5ddad0b22388766f007b24311c82a",
+  "anchor": {
+    "signature": "265SKbKK1xaVnYrm3UurHnH5G2B3dB3PgfBvytbk3Do4aSkWx7phdjDhTN3A4LmMVjmZhQsncDvFMmtWBdx4NQNk",
+    "memo": "tailback:20261202-2113:2911e26ff0e749f7feb6730f55f1bbfdfba5ddad0b22388766f007b24311c82a",
+    "wallet": "5WV7yyG8WM3vKshksXGZDkvPncDQSqWFnToKM1zcQKAA",
+    "cluster": "devnet",
+    "explorerUrl": "https://explorer.solana.com/tx/265SKbKK1xaVnYrm3UurHnH5G2B3dB3PgfBvytbk3Do4aSkWx7phdjDhTN3A4LmMVjmZhQsncDvFMmtWBdx4NQNk?cluster=devnet"
+  },
+  "assumptions": {
+    "startCapitalUsd": 10000,
+    "feeBpsPerSide": 25,
+    "slippageBpsPerSide": 50,
+    "note": "Long-only, all-in/all-out for breakout and mean-reversion; DCA buys $250 weekly behind a volume filter. Open positions are valued at liquidation value (last close minus exit cost) at the window end."
+  },
+  "tokens": [
+    {
+      "symbol": "cbBTC",
+      "name": "Coinbase Wrapped BTC",
+      "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+      "poolAddress": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": -2.17,
+      "returnsPct": {
+        "buyhold": -3.63,
+        "momentum": -8.3,
+        "meanrev": -17.37,
+        "dca": -1.16
+      },
+      "maxDrawdownPct": {
+        "buyhold": -32.15,
+        "momentum": -18.07,
+        "meanrev": -17.74,
+        "dca": -3.27
+      }
+    },
+    {
+      "symbol": "STONK",
+      "name": "STONK",
+      "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "poolAddress": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "candles": 95,
+      "window": "2026-08-12..2026-12-02",
+      "priceChangePct": 360.96,
+      "returnsPct": {
+        "buyhold": 354.07,
+        "momentum": -28.06,
+        "meanrev": 0,
+        "dca": 5.02
+      },
+      "maxDrawdownPct": {
+        "buyhold": -91.71,
+        "momentum": -34.78,
+        "meanrev": 0,
+        "dca": -43.75
+      }
+    },
+    {
+      "symbol": "ZEC",
+      "name": "Zcash",
+      "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+      "poolAddress": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": 119.24,
+      "returnsPct": {
+        "buyhold": 115.96,
+        "momentum": 111.02,
+        "meanrev": -9.24,
+        "dca": 5.79
+      },
+      "maxDrawdownPct": {
+        "buyhold": -58.67,
+        "momentum": -33.66,
+        "meanrev": -29.57,
+        "dca": -19.31
+      }
+    },
+    {
+      "symbol": "HYPE",
+      "name": "HYPE",
+      "address": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+      "poolAddress": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": 17.31,
+      "returnsPct": {
+        "buyhold": 15.56,
+        "momentum": 2.85,
+        "meanrev": 1.54,
+        "dca": -0.89
+      },
+      "maxDrawdownPct": {
+        "buyhold": -38.21,
+        "momentum": -29.95,
+        "meanrev": -14.25,
+        "dca": -10.56
+      }
+    },
+    {
+      "symbol": "WETH",
+      "name": "Wrapped Ether (Wormhole)",
+      "address": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+      "poolAddress": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": 6.34,
+      "returnsPct": {
+        "buyhold": 4.76,
+        "momentum": 16.74,
+        "meanrev": -18.42,
+        "dca": -2.44
+      },
+      "maxDrawdownPct": {
+        "buyhold": -41.5,
+        "momentum": -12.39,
+        "meanrev": -20.07,
+        "dca": -8.56
+      }
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology - Backpack Securities",
+      "address": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
+      "poolAddress": "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5",
+      "candles": 162,
+      "window": "2026-06-22..2026-12-02",
+      "priceChangePct": -41.68,
+      "returnsPct": {
+        "buyhold": -42.55,
+        "momentum": -16.67,
+        "meanrev": -20.35,
+        "dca": -9.18
+      },
+      "maxDrawdownPct": {
+        "buyhold": -50.69,
+        "momentum": -20.56,
+        "meanrev": -36.52,
+        "dca": -15.27
+      }
+    },
+    {
+      "symbol": "NVDAx",
+      "name": "NVIDIA xStock",
+      "address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "poolAddress": "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": -26.24,
+      "returnsPct": {
+        "buyhold": -27.34,
+        "momentum": -16.58,
+        "meanrev": -17.15,
+        "dca": -4.45
+      },
+      "maxDrawdownPct": {
+        "buyhold": -45.96,
+        "momentum": -16.58,
+        "meanrev": -30.79,
+        "dca": -7.54
+      }
+    },
+    {
+      "symbol": "Bonk",
+      "name": "Bonk",
+      "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+      "poolAddress": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": -49.42,
+      "returnsPct": {
+        "buyhold": -50.18,
+        "momentum": -41.19,
+        "meanrev": 0.45,
+        "dca": -9.01
+      },
+      "maxDrawdownPct": {
+        "buyhold": -59.57,
+        "momentum": -41.19,
+        "meanrev": -29.35,
+        "dca": -13.74
+      }
+    },
+    {
+      "symbol": "WBTC",
+      "name": "Wrapped BTC (Wormhole)",
+      "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "poolAddress": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": -1.98,
+      "returnsPct": {
+        "buyhold": -3.44,
+        "momentum": -1.56,
+        "meanrev": -14.02,
+        "dca": -2.86
+      },
+      "maxDrawdownPct": {
+        "buyhold": -31.87,
+        "momentum": -12.61,
+        "meanrev": -14.02,
+        "dca": -6.7
+      }
+    },
+    {
+      "symbol": "SPCX",
+      "name": "SpaceX - Backpack Securities",
+      "address": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "poolAddress": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "candles": 174,
+      "window": "2026-06-12..2026-12-02",
+      "priceChangePct": -16.97,
+      "returnsPct": {
+        "buyhold": -18.21,
+        "momentum": -14.83,
+        "meanrev": 16.25,
+        "dca": -1.62
+      },
+      "maxDrawdownPct": {
+        "buyhold": -47.39,
+        "momentum": -25.32,
+        "meanrev": -15.43,
+        "dca": -10.04
+      }
+    },
+    {
+      "symbol": "TRUMP",
+      "name": "OFFICIAL TRUMP",
+      "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "poolAddress": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": -50.38,
+      "returnsPct": {
+        "buyhold": -51.12,
+        "momentum": 11.44,
+        "meanrev": -39.21,
+        "dca": -12.69
+      },
+      "maxDrawdownPct": {
+        "buyhold": -74.03,
+        "momentum": -26.39,
+        "meanrev": -44.48,
+        "dca": -18.37
+      }
+    },
+    {
+      "symbol": "RAY",
+      "name": "Raydium",
+      "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "poolAddress": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": 139.57,
+      "returnsPct": {
+        "buyhold": 135.99,
+        "momentum": 211.38,
+        "meanrev": 0,
+        "dca": 13.92
+      },
+      "maxDrawdownPct": {
+        "buyhold": -49.88,
+        "momentum": -26.13,
+        "meanrev": 0,
+        "dca": -22.31
+      }
+    },
+    {
+      "symbol": "USELESS",
+      "name": "USELESS COIN",
+      "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+      "poolAddress": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "candles": 180,
+      "window": "2026-06-06..2026-12-02",
+      "priceChangePct": 57.67,
+      "returnsPct": {
+        "buyhold": 55.31,
+        "momentum": 100.92,
+        "meanrev": 60.61,
+        "dca": 10.99
+      },
+      "maxDrawdownPct": {
+        "buyhold": -79.85,
+        "momentum": -44.97,
+        "meanrev": -16.25,
+        "dca": -52.71
+      }
+    },
+    {
+      "symbol": "SI",
+      "name": "Super Inu",
+      "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "poolAddress": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "candles": 73,
+      "window": "2026-09-21..2026-12-02",
+      "priceChangePct": 1510.76,
+      "returnsPct": {
+        "buyhold": 1486.69,
+        "momentum": 127.1,
+        "meanrev": 0,
+        "dca": 59.81
+      },
+      "maxDrawdownPct": {
+        "buyhold": -92.33,
+        "momentum": -0.75,
+        "meanrev": 0,
+        "dca": -44.98
+      }
+    },
+    {
+      "symbol": "CATE",
+      "name": "Catecoin",
+      "address": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "poolAddress": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "candles": 130,
+      "window": "2026-07-26..2026-12-02",
+      "priceChangePct": 266.15,
+      "returnsPct": {
+        "buyhold": 260.68,
+        "momentum": -43.64,
+        "meanrev": 19.22,
+        "dca": 0.4
+      },
+      "maxDrawdownPct": {
+        "buyhold": -87.46,
+        "momentum": -68.23,
+        "meanrev": -19.46,
+        "dca": -44.05
+      }
+    },
+    {
+      "symbol": "ANSEM",
+      "name": "The Black Bull",
+      "address": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
+      "poolAddress": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "candles": 170,
+      "window": "2026-06-16..2026-12-02",
+      "priceChangePct": 8605.16,
+      "returnsPct": {
+        "buyhold": 8475.07,
+        "momentum": -56.46,
+        "meanrev": -76.79,
+        "dca": 305.26
+      },
+      "maxDrawdownPct": {
+        "buyhold": -96.17,
+        "momentum": -57.27,
+        "meanrev": -80.42,
+        "dca": -95.18
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "symbol": "BRK.Bx",
+      "reason": "only 5 daily candles (< 60)"
+    }
+  ]
+}
