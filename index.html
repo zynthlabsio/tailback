@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailBack — Backtesting Studio for Solana Long-Tail Tokens</title>
+<meta name="description" content="TailBack backtests simple rule strategies on real CoinGecko pool history for Solana long-tail tokens: equity curves, every trade, and the risk — with fees and slippage shown.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">TB</div>
+    <div>
+      <h1>TailBack</h1>
+      <p class="tagline">Backtesting studio for Solana long-tail tokens</p>
+    </div>
+  </div>
+  <div class="attribution-chip">Data by CoinGecko API</div>
+</header>
+
+<section class="runbar" id="runbar">
+  <span class="muted">Loading published run…</span>
+</section>
+
+<main>
+  <section class="card">
+    <div class="card-head">
+      <h2>Published run — every token, every strategy</h2>
+      <span class="attribution">Data by CoinGecko API</span>
+    </div>
+    <p class="hint">Default parameters, $10,000 start, 25 bps fee + 50 bps slippage per side. Click a row to open it in the studio below and re-run it your way.</p>
+    <div class="table-wrap">
+      <table id="leaderboard">
+        <thead>
+          <tr>
+            <th>Token</th><th>Window</th><th>Price Δ</th>
+            <th>Buy &amp; Hold</th><th>Momentum</th><th>Mean Rev.</th><th>DCA</th>
+            <th>Best</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card" id="studio">
+    <div class="card-head">
+      <h2>Studio — re-run any backtest in your browser</h2>
+      <span class="attribution">Data by CoinGecko API</span>
+    </div>
+    <div class="controls">
+      <label>Token
+        <select id="tokenSel"></select>
+      </label>
+      <label>Strategy
+        <select id="strategySel">
+          <option value="momentum">Momentum Breakout (Donchian)</option>
+          <option value="meanrev">Mean Reversion (RSI)</option>
+          <option value="dca">Liquidity-Filtered DCA</option>
+          <option value="buyhold">Buy &amp; Hold</option>
+        </select>
+      </label>
+      <span id="paramFields" class="param-fields"></span>
+      <label>Fee (bps/side)
+        <input type="number" id="feeBps" value="25" min="0" max="500" step="1">
+      </label>
+      <label>Slippage (bps/side)
+        <input type="number" id="slippageBps" value="50" min="0" max="1000" step="1">
+      </label>
+      <label>Capital ($)
+        <input type="number" id="capital" value="10000" min="100" step="100">
+      </label>
+    </div>
+    <div class="token-meta" id="tokenMeta"></div>
+    <canvas id="priceChart" class="chart small"></canvas>
+    <canvas id="equityChart" class="chart"></canvas>
+    <div class="legend">
+      <span class="swatch strat"></span><span id="legendStrat">Strategy</span>
+      <span class="swatch bench"></span><span>Buy &amp; Hold (same token)</span>
+      <span class="attribution right">Data by CoinGecko API</span>
+    </div>
+    <div class="metrics" id="metrics"></div>
+    <p class="assumptions" id="assumptions"></p>
+    <h3>Trades</h3>
+    <div class="table-wrap">
+      <table id="trades">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>TailBack</strong> — built for the CoinGecko × Superteam “Long Tail” hackathon, Trading and financial markets track. Backtests are simulations on historical pool data; they are not financial advice and past performance does not predict future returns.</p>
+  <p>Market data: <span class="attribution">Data by CoinGecko API</span> · Run digests are anchored in Solana devnet memo transactions so published numbers cannot be quietly edited afterwards (see the run bar above).</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

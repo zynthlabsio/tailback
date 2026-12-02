@@ -1,0 +1,12 @@
+{
+  "runId": "20261202-2113",
+  "sha256": "2911e26ff0e749f7feb6730f55f1bbfdfba5ddad0b22388766f007b24311c82a",
+  "anchored": true,
+  "anchor": {
+    "signature": "265SKbKK1xaVnYrm3UurHnH5G2B3dB3PgfBvytbk3Do4aSkWx7phdjDhTN3A4LmMVjmZhQsncDvFMmtWBdx4NQNk",
+    "memo": "tailback:20261202-2113:2911e26ff0e749f7feb6730f55f1bbfdfba5ddad0b22388766f007b24311c82a",
+    "wallet": "5WV7yyG8WM3vKshksXGZDkvPncDQSqWFnToKM1zcQKAA",
+    "cluster": "devnet",
+    "explorerUrl": "https://explorer.solana.com/tx/265SKbKK1xaVnYrm3UurHnH5G2B3dB3PgfBvytbk3Do4aSkWx7phdjDhTN3A4LmMVjmZhQsncDvFMmtWBdx4NQNk?cluster=devnet"
+  }
+}
